@@ -1,8 +1,8 @@
 class Scope < Formula
   desc "Local-first kanban for projects, epics, stories, and bugs — CLI + web UI"
   homepage "https://github.com/briannadoubt/scope"
-  url "https://github.com/briannadoubt/scope/archive/refs/tags/v0.11.0.tar.gz"
-  sha256 "434ae8d0fe8db2d06cebfd68e5b650e26154ff3a06a41631952b76715b0ac302"
+  url "https://github.com/briannadoubt/scope/archive/refs/tags/v0.11.1.tar.gz"
+  sha256 "0bdf018b6c93988e2682fb89020157094461fe25e8c36a63d3e44292f0713261"
   license "MIT"
   head "https://github.com/briannadoubt/scope.git", branch: "main"
 
